@@ -2,10 +2,10 @@
 
 This simple Python script creates PartitionFinder2 data blocks from simple Geneious annotation file.
 
-Example of input file (the file should contain two types of subsets: 'nonconding' and 'coding':
+Example of input file (the file should contain two types of subsets: 'noncoding' and 'coding':
 
-`noncoding	1	2676`
-`coding	2677	3156`
+`noncoding	1	2676  `
+`coding	2677	3156  `
 `noncoding	3157	3260`
 `coding	3261	4354`
 `noncoding	4355	6320`
