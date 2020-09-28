@@ -1,6 +1,6 @@
 # partition_prep
 
-This simple Python script creates PartitionFinder2 data blocks from simple Geneious annotation file.
+### This simple Python script creates PartitionFinder2 data blocks from simple Geneious annotation file.
 
 Example of input file ('partition.txt'):
 
